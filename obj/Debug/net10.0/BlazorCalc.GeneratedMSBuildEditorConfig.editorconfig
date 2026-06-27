@@ -65,3 +65,7 @@ build_metadata.AdditionalFiles.CssScope = b-iaii301z41
 [C:/Users/Mugetsu/source/repos/BlazorCalc/BlazorCalc/Components/Layout/ReconnectModal.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUmVjb25uZWN0TW9kYWwucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-ugg5ld0eip
+
+[C:/Users/Mugetsu/source/repos/BlazorCalc/BlazorCalc/Components/Pages/Calculator.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDYWxjdWxhdG9yLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-tjy2dlveci

@@ -361,3 +361,9 @@ main[b-0f3sn6vb7w] {
         opacity: 0;
     }
 }
+/* /Components/Pages/Calculator.razor.rz.scp.css */
+.large-select[b-tjy2dlveci] {
+    font-size: 1rem;
+    padding: 3px 3px; 
+    min-width: 50px; 
+    cursor: pointer;

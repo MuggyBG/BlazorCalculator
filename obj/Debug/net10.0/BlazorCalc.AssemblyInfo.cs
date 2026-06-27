@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BlazorCalc")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+18fe6915d527b29002407bd527ef670674319c03")]
 [assembly: System.Reflection.AssemblyProductAttribute("BlazorCalc")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BlazorCalc")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
