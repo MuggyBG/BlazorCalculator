@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "jOJrx2/oa1Y=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mugetsu\\source\\repos\\BlazorCalc\\BlazorCalc\\BlazorCalc.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mugetsu\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.7\\microsoft.aspnetcore.app.internal.assets.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}
